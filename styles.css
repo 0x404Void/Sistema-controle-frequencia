@@ -89,3 +89,10 @@ button {
 .botoes button:active {
     transform: scale(0.96);
 }
+
+#graficoFrequencia {
+    width: 100%;
+    height: 400px;
+    margin-top: 40px;
+
+}

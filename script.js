@@ -1,4 +1,5 @@
-let alunos = [];
+let alunos = JSON.parse(localStorage.getItem("alunos")) || [];
+let grafico;
 
 
 // CARREGAR DADOS
@@ -60,16 +61,17 @@ function mostrarAlunos() {
 
             <div class="botoes">
                 <button onclick="marcarPresenca(${index})">
-                    <i class"fa-solid fa-check"></i>   
+                    <i class="fa-solid fa-check"></i>
                 </button>
 
                 <button onclick="marcarFalta(${index})">
-                    <i class"fa-solid fa-xmark"></i>
+                    <i class="fa-solid fa-xmark"></i>
                 </button>
 
                 <button onclick="excluirAluno(${index})">
-                    <i class"fa-solid fa-trash"></i>
+                    <i class="fa-solid fa-trash"></i>
                 </button>
+            </div>
             </div>
         `;
 
@@ -77,6 +79,7 @@ function mostrarAlunos() {
 
     });
 }
+
 
 
 // Marcar Presença
